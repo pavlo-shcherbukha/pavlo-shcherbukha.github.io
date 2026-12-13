@@ -1,9 +1,11 @@
-## layout: post
+---
+layout: post
 title: "Чому Agentic RAG (як Microsoft Foundry IQ) зазнає невдачі без організаційної дисципліни і що побудувати замість цього при вивченні Azure"
 date: 2026-12-12 10:00:01
 categories: \[any\]
 permalink: posts/2026-12-12/msfoundryiq/
 published: true
+---
 
 * [1. Де реальна межа між детермінованою інтеграцією та AI-пошуком](#p-1)
 
