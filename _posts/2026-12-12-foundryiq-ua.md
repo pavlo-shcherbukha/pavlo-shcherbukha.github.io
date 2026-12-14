@@ -13,6 +13,8 @@ published: true
 
 * [3. Практична альтернатива для тих, хто хоче реально освоїти Azure-контейнери](#p-3)
 
+* [4. Лінки на документацію програмних продуктів, що згадуються](#p-4)
+
 *«Why Agentic RAG (like Microsoft Foundry IQ) Fails Without Organizational Discipline — and What to Build Instead in Azure»*
 
 ## 1. Де реальна межа між детермінованою інтеграцією та AI-пошуком {#p-1}
@@ -170,3 +172,20 @@ Foundry IQ — це підсилювач для вже зрілої, дисци�
 * як розгорнути інфраструктуру та код у хмарі;
 
 * як перевірити й протестувати роботу системи вже в хмарному середовищі.
+
+
+## 4. Лінки на документацію програмних продуктів, що згадуються {#p-4}
+
+- [IBM Watson Discovery](https://cloud.ibm.com/docs/discovery-data?topic=discovery-data-about)
+
+- [What is Foundry IQ](https://learn.microsoft.com/en-us/azure/search/search-what-is-azure-search?tabs=indexing%2Cquickstarts)
+
+- [Choose an Azure compute service](https://learn.microsoft.com/en-us/azure/architecture/guide/technology-choices/compute-decision-tree?toc=%2Fazure%2Fapp-service%2Ftoc.json&bc=%2Fazure%2Fapp-service%2Fbreadcrumb%2Ftoc.json)
+
+- [Azure Container Apps overview](https://learn.microsoft.com/en-us/azure/container-apps/overview)
+
+- [Jobs in Azure Container Apps](https://learn.microsoft.com/en-us/azure/container-apps/jobs?tabs=azure-cli)
+
+-[What is Azure Container Instances](https://learn.microsoft.com/en-us/azure/container-instances/container-instances-overview)
+
+- [Azure Functions documentation](https://learn.microsoft.com/en-us/azure/azure-functions/)
